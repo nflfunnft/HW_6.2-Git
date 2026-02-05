@@ -242,6 +242,11 @@ p {
     margin-bottom: 30px;
 }
 
+.contacts__btn:hover {
+    background-color: #222;
+    /* додав ховер ефект до кнопки згідно завдання 6.2 */
+}
+
 .contacts__socials {
     margin-top: 0;
     padding: 0;
