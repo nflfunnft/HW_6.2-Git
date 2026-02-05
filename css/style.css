@@ -31,6 +31,12 @@ body {
     padding-left: 0;
 }
 
+.menu a:hover,
+.menu a:focus {
+    font-weight: 700;
+    /* жирний текст при наведенні */
+}
+
 .menu__item {
     display: inline-block;
     width: calc(20% - 4px);
