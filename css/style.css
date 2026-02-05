@@ -1,0 +1,258 @@
+html,
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 970px;
+    margin: 0 auto;
+}
+
+.header {
+    padding: 28px 0 0;
+}
+
+.nav {
+    max-width: 970px;
+    margin: 0 auto;
+    border-bottom: 1px solid #828282;
+    padding-bottom: 28px;
+}
+
+.menu {
+    max-width: 496px;
+    margin: 0 auto;
+    list-style: none;
+    padding-left: 0;
+}
+
+.menu__item {
+    display: inline-block;
+    width: calc(20% - 4px);
+    text-align: center;
+}
+
+.menu__link {
+    text-decoration: none;
+    font-size: 18px;
+    color: #828282;
+}
+
+h1 {
+    text-align: left;
+    padding: 12px 0 50px;
+    margin: 0;
+    font-size: 48px;
+    color: #000;
+}
+
+.hero-banner {
+    margin-bottom: 0;
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 387px;
+    object-fit: cover;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 34px;
+}
+
+.title-lg {
+    margin-bottom: 50px;
+}
+
+.title-sm {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+}
+
+.about__me {
+    margin-top: 0;
+    padding: 100px 0 100px;
+    /* width: 1440px; */
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #F6F6F6;
+    text-align: center;
+    justify-content: center;
+}
+
+.about__me p {
+    margin: 0;
+}
+
+.about__me p:not(:last-of-type) {
+    margin-bottom: 30px;
+}
+
+.skills {
+    text-align: center;
+    padding: 100px 0 100px;
+}
+
+.skills__ul {
+    list-style: none;
+    padding: 0;
+    margin: 50px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.skills__item {
+    width: 180px;
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.skill-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 25px;
+    object-fit: contain;
+}
+
+.skill-title {
+    margin: 0 0 60px 0;
+    font-size: 14px;
+    color: #828282;
+    max-width: 80px;
+}
+
+.skill-title-adobe {
+    margin: 0 0 60px 0;
+    font-size: 14px;
+    color: #828282;
+    max-width: 90px;
+}
+
+.skill-title-figma {
+    margin: 0 0 79px 0;
+    font-size: 14px;
+    color: #828282;
+    max-width: 80px;
+}
+
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    /* расстояние между звёздами */
+}
+
+.star {
+    width: 26px;
+    height: 26px;
+}
+
+.portfolio {
+    margin-top: 0;
+    padding: 100px 0 100px;
+    margin-left: auto;
+    margin-right: auto;
+    /* max-width: 1440px; */
+    text-align: center;
+    background-color: #F6F6F6;
+}
+
+.portfolio h2 {
+    margin-bottom: 50px;
+}
+
+.portfolio__ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.portfolio__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+}
+
+.portfolio__item img {
+    width: 970px;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.portfolio__item a {
+    font-size: 18px;
+    color: #000;
+    text-decoration: underline;
+}
+
+.like__me__ul__svg {
+    list-style: none;
+}
+
+.footer {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.contacts__text {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 60px;
+}
+
+.contacts__btn {
+    padding: 10px 14px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 22px;
+    border: none;
+    font-size: 18px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 700;
+    /* bold */
+    letter-spacing: 0.1em;
+    /* +10% до ширини символів */
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.contacts__socials {
+    margin-top: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.contacts__socials img {
+    width: 40px;
+    height: 40px;
+}
+
+.contacts__like__txt {
+    margin: 0 0;
+    font-size: 14px;
+    color: #828282;
+}
