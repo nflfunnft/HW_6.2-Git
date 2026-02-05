@@ -257,6 +257,11 @@ p {
     height: 40px;
 }
 
+.contacts__socials a:hover img {
+    opacity: 0.5;
+    /* Додав прозорості при наведенні мишки */
+}
+
 .contacts__like__txt {
     margin: 0 0;
     font-size: 14px;
